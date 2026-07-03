@@ -62,3 +62,4 @@ Para frenar y limpiar:
 ```bash
 docker compose down
 ```
+
